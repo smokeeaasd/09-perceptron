@@ -1,4 +1,4 @@
-# machine_learn_0526
+# Perceptron
 
 Projeto focado na implementação do algoritmo **Perceptron** (Rosenblatt), um classificador binário linear desenvolvido "from scratch" utilizando apenas **NumPy**. O projeto explora a regra de aprendizado do Perceptron para classificação de dados linearmente separáveis, com diferentes estratégias de inicialização de pesos e visualização da fronteira de decisão.
 
